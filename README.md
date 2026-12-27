@@ -1,5 +1,9 @@
 # **LintRC**
 
+> **Retired.** LintRC is retired and no longer maintained. Existing versions remain available for compatibility. For new projects, run linters directly through project scripts or CI.
+>
+> [npm package](https://www.npmjs.com/package/@sp-packages/lintrc) · Final release **v2.0.0**. The original documentation follows for reference.
+
 <p align="center"><i>A lightweight CLI tool for running multiple linters efficiently.</i></p>
 
 <p align="center">
